@@ -94,6 +94,10 @@ If your program is compiled set 'main2.py' and 'main3.py' name for them, It's wi
 4. Your plugin should not violate human rights law.
 You can read human rights on <a href="https://www.un.org/en/universal-declaration-human-rights/">here</a>.
 
+# Articles and sales booklet
+Also we have a wiki on <a href="https:///github.com">Github.com</a>. You can see articles and sales booklet here:
+<a href="https://github.com/witblack/G3nius-tools/wiki">https://github.com/witblack/G3nius-tools/wiki</a>
+
 # Donate us
 Thank you for donate hope to us
 
