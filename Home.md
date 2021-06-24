@@ -7,9 +7,9 @@ Donate me if you like G3nius-Tools.<br/>
    BTC Wallet: 17865b41-ec39-4798-a70d-242b14fa15dd<br/>
 <br/>
 Also you can use this social networks to contact us:<br/>
-> Instagram: [@WitBlack80](https://instagram.com/WitBlack80)
-> Telegram: [@WitBlack](https://t.me/WitBlack)
-> Web Site: [BugZone.ir](https://BugZone.ir)
-> E-Mail: [admin@BugZone.ir](mailto:admin@bugzone.ir)
-
-Enjoy using :)
+> Instagram: [@WitBlack80](https://instagram.com/WitBlack80)<br/>
+> Telegram: [@WitBlack](https://t.me/WitBlack)<br/>
+> Web Site: [BugZone.ir](https://BugZone.ir)<br/>
+> E-Mail: [admin@BugZone.ir](mailto:admin@bugzone.ir)<br/>
+<br/>
+Enjoy using :)<br/>
